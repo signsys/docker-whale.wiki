@@ -3,10 +3,10 @@
     sudo cp sources.list sources.list.bak
     sudo vi sources.list
 
-## vi 바꾸기 명령어
-:%s/kr.archive.ubuntu.com/ftp.daumkakao.com/g
-:%s/security.ubuntu.com/ftp.daumkakao.com/g
-:wq
+    * vi 바꾸기 명령어
+    :%s/kr.archive.ubuntu.com/ftp.daumkakao.com/g
+    :%s/security.ubuntu.com/ftp.daumkakao.com/g
+    :wq
 
 # ssh 설치
 sudo apt-get update
