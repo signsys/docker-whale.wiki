@@ -1,4 +1,4 @@
-# Ubuntu 저장소(repository) 변경하기
+Ubuntu 저장소(repository) 변경하기
 
     cd /etc/apt
     sudo cp sources.list sources.list.bak
