@@ -5,5 +5,5 @@
 1. Update the apt apackage index
 
 ```
-        $ sudo apt-get update
+    $ sudo apt-get update
 ```
